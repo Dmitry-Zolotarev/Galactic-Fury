@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Galactic Fury</string>
+    <string name="record">Your best score:</string>
+    <string name="score">Your score:</string>
+    <string name="game_over">Game over!</string>
+    <string name="killed">Your ship is destroyed.</string>
+</resources>

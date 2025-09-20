@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".MainMenu">
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_marginTop="170sp"
+        android:layout_marginHorizontal="30sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/record"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/record"
+        android:textAlignment="center"
+        android:textStyle="italic"
+        android:textColor="@color/red"
+        android:textSize="32dp"
+        android:layout_marginTop="450sp" />
+
+    <ImageButton
+        android:id="@+id/play"
+        android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="300sp"
+        android:background="@color/transparent"
+        android:onClick="startGame"
+        app:srcCompat="@drawable/play"
+        tools:srcCompat="@drawable/play" />
+    <com.dimazed04.galactic_fury.MenuView
+        android:id="@+id/best"
+        android:layout_marginTop="500sp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/transparent"
+        tools:ignore="MissingConstraints"   />
+    <com.yandex.mobile.ads.banner.BannerAdView
+        android:id="@+id/banner1"
+        android:layout_alignParentTop="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent" />
+    <com.yandex.mobile.ads.banner.BannerAdView
+        android:id="@+id/banner2"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent" />
+</RelativeLayout>

@@ -1,0 +1,54 @@
+# Build folders
+/build/
+**/build/
+out/
+
+# Gradle
+.gradle/
+**/.gradle/
+gradle-app.setting
+gradle-app.properties
+!gradle-wrapper.jar
+!gradlew
+!gradlew.bat
+
+# Local configuration
+local.properties
+*.keystore
+*.jks
+*.keystore.properties
+*.signing.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Android generated
+captures/
+.externalNativeBuild/
+.cxx/
+*.ap_
+*.dex
+*.class
+*.so
+
+# NDK
+obj/
+.gen/
+
+# Firebase / Google Services
+google-services.json
+GoogleService-Info.plist
+
+# Misc
+*.tmp
+*.orig
